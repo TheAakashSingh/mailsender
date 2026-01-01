@@ -1,0 +1,16 @@
+node_modules
+.next
+.env
+.env.local
+.env*.local
+.DS_Store
+*.log
+.git
+.gitignore
+README.md
+DEPLOY.md
+QUICK_START.md
+VERCEL_DEPLOY.md
+DEPLOY_VERCEL.md
+VERCEL_FIX.md
+VERCEL_BUILD_FIX.md
